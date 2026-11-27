@@ -7,7 +7,7 @@ Desarrollo, fabricación mediante electrónica impresa (serigrafía) y caracteri
 
 El repositorio está dividido en dos secciones principales correspondientes al diseño CAD de las máscaras serigráficas y al procesamiento de datos de laboratorio:
 
-### 1. Diseño CAD y Máscaras de Impresión (`/Diseno_KiCad`)
+### 1. Diseño CAD y Máscaras de Impresión (`/Diseño sensor piezorresistivo`)
 Archivos fuente desarrollados en **KiCad 9.0** junto con las exportaciones en formato PDF listas para el revelado de pantallas serigráficas:
 * `Diseño sensor piezorresistivo.kicad_pro` / `.kicad_pcb` / `.kicad_sch`: Archivos nativos del proyecto, esquemático y trazado de pistas en KiCad.
 * `Diseño sensor piezorresistivo-F_Cu.pdf` & `B_Cu.pdf`: Máscaras de pistas conductoras (electrodos interdigitales superiores e inferiores).
